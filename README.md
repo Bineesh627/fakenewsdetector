@@ -269,3 +269,25 @@ For questions or support, please contact the project maintainers.
 ---
 
 **Note**: This project is for educational purposes. Always verify information from multiple sources before making decisions based on fake news detection results.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    U[User pastes text or URL] --> W[Django web app]
+    W --> T[Text preprocessing]
+    T --> M[LSTM classifier<br/>TensorFlow / Keras]
+    M --> P[Real / fake prediction<br/>with confidence score]
+    P --> W
+    W --> AU[Authentication]
+    W --> AD[Admin management]
+    W --> FB[Community feedback]
+```
+
+## Highlights
+
+- LSTM fake-news classifier for pasted text or a URL, with a confidence score.
+- User authentication, admin management and community feedback features.
+- Model and dataset published on Hugging Face: https://huggingface.co/bineesh627
+
+<!-- TODO screenshots: prediction result with confidence, admin dashboard, feedback view. Add live demo or video link when deployed. -->
