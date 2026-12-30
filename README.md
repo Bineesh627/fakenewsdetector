@@ -1,5 +1,10 @@
 # TruthGuard - Fake News Detector
 
+
+## Screenshot
+
+![TruthGuard AI homepage](docs/screenshot.svg)
+
 A Django-based web application that uses machine learning (LSTM) to detect fake news from text or URLs. The platform provides real-time predictions, user authentication, admin management, and community feedback features.
 
 ## 🚀 Features
