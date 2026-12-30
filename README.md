@@ -7,6 +7,23 @@
 
 A Django-based web application that uses machine learning (LSTM) to detect fake news from text or URLs. The platform provides real-time predictions, user authentication, admin management, and community feedback features.
 
+## Demo
+
+No public deployment is available yet. See the screenshot above for the interface, or run it locally:
+
+```bash
+git clone https://github.com/Bineesh627/fakenewsdetector.git
+cd fakenewsdetector
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+python manage.py makemigrations
+python manage.py migrate
+python manage.py runserver
+```
+
+Then open `http://127.0.0.1:8000/` in your browser.
+
 ## 🚀 Features
 
 ### For Users
